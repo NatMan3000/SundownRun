@@ -3,6 +3,7 @@ type: reference
 title: "Sundown Run multiplayer and CALDERA FM write-ups"
 description: "The LAN multiplayer relay and the in-browser CALDERA FM AI radio station: how each is built and switched on."
 created: 2026-11-15
+topics: [sundown-run, multiplayer, lan-relay, caldera-fm, ai-radio]
 ---
 
 # Multiplayer and CALDERA FM

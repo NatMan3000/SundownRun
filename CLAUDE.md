@@ -34,8 +34,8 @@ Multiplayer activation is URL-driven (`?mp=1&name=JOSH&color=red`) because both 
 
 - **`CONSTITUTION.md`** - the binding standard. Art direction ("Golden Hour" - warm low sun, long shadows, atmosphere-everywhere), the 60fps performance budget, and gameplay feel rules. All disputes are settled against this document, never against taste-in-the-moment. Amend deliberately, never drive-by.
 - **`src/core/config.ts`** - Josh's kid-facing knob file. Every tunable (car colour, engine power, grip, camera, time of day) lives here; editing it hot-reloads in the browser. This is the intended entry point for a non-technical collaborator - see the README's "Josh: this bit is for you" section.
-- **`src/net/`, `server/relay.ts`, `server/mp.ts`** - LAN multiplayer: `bun run mp` starts a Bun WebSocket relay (port 5200) plus vite `--host`; activation is `?mp=1`. Detail: `docs/architecture-multiplayer-banter.md`.
-- **`src/banter/`** - CALDERA FM, the in-browser AI radio station (`CONFIG.radioDj`, default OFF; Gemma 4 E2B via transformers.js on WebGPU in a Web Worker). Detail: `docs/architecture-multiplayer-banter.md`.
+- **`src/net/`, `server/relay.ts`, `server/mp.ts`** - LAN multiplayer: `bun run mp` starts a Bun WebSocket relay (port 5200) plus vite `--host`; activation is `?mp=1`. Detail: `kb/architecture-multiplayer-banter.md`.
+- **`src/banter/`** - CALDERA FM, the in-browser AI radio station (`CONFIG.radioDj`, default OFF; Gemma 4 E2B via transformers.js on WebGPU in a Web Worker). Detail: `kb/architecture-multiplayer-banter.md`.
 - **`src/core/` / `src/vehicle/` / `src/world/` / `src/fx/` / `src/audio/` / `src/ui/` / `src/dev/`** - frozen core contracts (config / telemetry / store / terrain API) let multiple agents own separate slices of the repo without merge conflicts. Ownership boundaries used during the build:
   - **world** - terrain, track, trees, boundary/collision
   - **drive** - vehicle physics, steering, camera, laps

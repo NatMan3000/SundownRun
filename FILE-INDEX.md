@@ -38,4 +38,4 @@ are not indexed - see `~/.claude/rules/governance/file-index.md`.
 
 | File | Retention | Description |
 |------|-----------|-------------|
-| `docs/architecture-multiplayer-banter.md` | reference | LAN multiplayer relay and the CALDERA FM AI radio station write-ups (moved from CLAUDE.md 2026-11-15) |
+| `kb/architecture-multiplayer-banter.md` | reference | LAN multiplayer relay and the CALDERA FM AI radio station write-ups (moved from CLAUDE.md 2026-11-15) |
