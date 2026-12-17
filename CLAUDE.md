@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-**Sundown Run** - a golden-hour, open-world 3D driving game built for (and eventually by) Josh. Vite + React 19 + `@react-three/fiber` v9 + `@react-three/rapier` physics, Bun runtime. Shipped; remaining work is post-ship polish (`open-threads.md`).
+**Sundown Run** - a golden-hour, open-world 3D driving game built for (and eventually by) Josh. Vite + React 19 + `@react-three/fiber` v9 + `@react-three/rapier` physics, Bun runtime. Shipped; remaining work is post-ship polish (the Cluster Kanban).
 
 ## Stack
 
